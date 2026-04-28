@@ -517,9 +517,11 @@ public class Main {
     }
 }
 ```
-<img width="663" height="221" alt="image" src="https://github.com/user-attachments/assets/be70717a-4117-4cb2-8cca-5794dba09bd8" />
-<img width="371" height="218" alt="image" src="https://github.com/user-attachments/assets/f00c3cba-bbc6-475e-8e79-807849d13746" />
-<img width="438" height="197" alt="image" src="https://github.com/user-attachments/assets/6dc547ca-67b0-4616-bfc5-e75421b927d3" />
+<img width="821" height="226" alt="image" src="https://github.com/user-attachments/assets/bbaa690a-632e-421e-a545-81d5afa80480" />
+
+<img width="445" height="251" alt="image" src="https://github.com/user-attachments/assets/8e530993-bfb4-46f6-85a7-f3c1a0cc7678" />
+
+<img width="307" height="221" alt="image" src="https://github.com/user-attachments/assets/72b1a09e-732e-4d56-8272-9ae7e11c6f25" />
 
 ## assi-10
 
