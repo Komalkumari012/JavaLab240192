@@ -1193,7 +1193,7 @@ public class Main {
     }
 }
 ```
-<img width="891" height="190" alt="image" src="https://github.com/user-attachments/assets/1cb56f96-8b59-410c-8122-538fdd176636" />
+<img width="978" height="27" alt="image" src="https://github.com/user-attachments/assets/46ee26fd-2221-42ad-b331-2764c86983f4" />
 
 ## assi-18
 ```
@@ -1232,7 +1232,7 @@ public class Main {
     }
 }
 ```
-<img width="927" height="184" alt="image" src="https://github.com/user-attachments/assets/13526b40-8830-407f-ac6f-d1b22492ee69" />
+<img width="1162" height="85" alt="image" src="https://github.com/user-attachments/assets/3f3f99db-0cab-4e2a-8c10-091e7c53ded7" />
 
 
 ## assi-19
@@ -1270,7 +1270,7 @@ public class Main {
 }
 ```
 
-<img width="684" height="173" alt="image" src="https://github.com/user-attachments/assets/f0501d7e-d86d-4126-b70d-6010b1322b8e" />
+<img width="903" height="55" alt="image" src="https://github.com/user-attachments/assets/b743995e-d7d6-4154-85fd-3778d7a3cf14" />
 
 
 ## assi-20
@@ -1306,7 +1306,7 @@ public class Main {
     }
 }
 ```
-<img width="638" height="132" alt="image" src="https://github.com/user-attachments/assets/94335b59-ebf4-4cf8-9814-578948987976" />
+<img width="891" height="51" alt="image" src="https://github.com/user-attachments/assets/04080853-8c46-43f7-af8e-f1e4b806f0fb" />
 
 
 ## assi-21
